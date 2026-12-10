@@ -1,0 +1,135 @@
+
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "country": "India",
+    "role": "Batter",
+    "rating": 4.9,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Medium",
+    "price": 15000,
+    "image": "https://static.cricbuzz.com/a/img/v1/1080x608/i1/c1084850/we-better-put-our-head-down-and-just-work-hard-every-day-of-our-lives-kohli.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Rohit Sharma",
+    "country": "India",
+    "role": "Batter",
+    "rating": 4.8,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Off-Break",
+    "price": 14000,
+    "image": "https://www.sangritoday.com/uploads/images/202612/image_1200x675_6b1a253ad116d.webp"
+  },
+  {
+    "id": 3,
+    "name": "Hardik Pandya",
+    "country": "India",
+    "role": "All-Rounder",
+    "rating": 4.7,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Fast-Medium",
+    "price": 13000,
+    "image": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcR0RaCeDGoLzQVv1Fv8wn2_beiO7w2wkxsKAUbqTrdwF14EoE-mh8Zg82OCtGSqFxuLTkUHMECArs0iGhD8dcG4K6DxHGebFiZ2dK3dncXOGjj2nUhJTr-8b8OeGxk3ycUPwCoW3wgNUy1J&s=19"
+  },
+  {
+    "id": 4,
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "role": "Bowler",
+    "rating": 4.9,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Fast",
+    "price": 12000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVLvWwfcafHVrPdNzFhlcbZHrjBK5U6nYDqnaT99nCjKnxqepV4onMU-AjZ-EZlMrd3jQ4L1AzJe4cpKXokxy40SlkoXWYefWGqivNWeVJ&s=10"
+  },
+  {
+    "id": 5,
+    "name": "Shakib All Hasan",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "rating": 4.8,
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "Slow-Left-Arm-Orthodox",
+    "price": 11000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXeSZuxBV7PoaX8PuoUu2c6hw7E_zk23PnliRxXuh6AVEugsOWmwod6Dgy&s=10"
+  },
+  {
+    "id": 6,
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "role": "Batter",
+    "rating": 4.9,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Off-Break",
+    "price": 14500,
+    "image": "https://kashmirlife.net/wp-content/uploads/2026/08/Babar-Azam.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Mustafizur Rahman",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "rating": 4.9,
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Off-Break",
+    "price": 14500,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLPZG-hhoNAjK5MgDfcstIQULY-ib0oIo6gVmyQ3cJNw&s"
+  },
+  {
+    "id": 8,
+    "name": "Shaheen Afridi",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "rating": 4.8,
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "Left-Arm-Fast",
+    "price": 12500,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7miXtOgz9sCtsWcbseaI8F0bnUqXAsBoAKuxGWpe14PUb6fp4_mMmpb3wBYFC0IoJgFHewl3uPK4ezShpiiGXgswhRHfb_M6zTysRqA&s=10"
+  },
+  {
+    "id": 9,
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "role": "Batter",
+    "rating": 4.7,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Off-Break",
+    "price": 11500,
+    "image": "https://img.cricwaves.com/articles/2026/06/1781266324356-tcfjz97c-kane-williamson.webp"
+  },
+  {
+    "id": 10,
+    "name": "Glenn Maxwell",
+    "country": "Australia",
+    "role": "All-Rounder",
+    "rating": 4.8,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Off-Break",
+    "price": 13500,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnMN_5PdfZ3Dad2jnM8Finf_AUA5e-U96BCd_opSVTS4ciRgz0-zRMa4YTNEWC7jWncLuEfcYSqOz1vLcWOvmygJSfp0wDTG5XUr32-qr8&s=10"
+  },
+  {
+    "id": 11,
+    "name": "Jos Buttler",
+    "country": "England",
+    "role": "Wicket-Keeper",
+    "rating": 4.9,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Medium",
+    "price": 14000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3gXRdKaShc5PS0QqX0RnSuZ5Qi67yFhV_q5Eo2LjpXA&s=10"
+  },
+  {
+    "id": 12,
+    "name": "Mahmudullah Riyad",
+    "country": "Bangladesh",
+    "role": "Batter",
+    "rating": 4.7,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Left-Arm-Fast-Medium",
+    "price": 10500,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3feoL7kIjGIkQfj40yqQndtB6ebDAGPhGw_sQVK_MZKgMKJGLLFbICcIBuhZjl1JPg-UWsshbCeruz1VQARr1qx8iNYU_uRZApGG12w&s=10"
+  }
+]

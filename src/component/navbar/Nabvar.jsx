@@ -1,8 +1,8 @@
 import logo from '../../assets/image/logo.png'
 import Dollar from '../../assets/image/dollar.png'
-const Nabvar = () => {
+const Nabvar = ({coin}) => {
     return (
-        <div className="navbar bg-base-100 shadow-sm px-6 sticky top-0">
+        <div className="navbar bg-base-100 z-30 shadow-sm px-6 sticky top-0">
             <div className="flex-1">
                 <img className='max-w-xs' src={logo} alt="header logo" />
             </div>
@@ -14,7 +14,7 @@ const Nabvar = () => {
                     <li><a href="#">Schedules</a></li>
                 </ul>
                 <button className='px-4 flex items-center gap-2 text-base font-medium'>
-                    <span>0</span> Coin <img src={Dollar} alt="dollar image" />
+                    <span>{coin}</span> Coin <img src={Dollar} alt="dollar image" />
                 </button>
             </div>
         </div>
