@@ -39,20 +39,16 @@ const Selected = ({selectedPlayer, setSelectedPlayer, coin, setCoin }) => {
                                     </div>
                                 </div>
 
-                                <button className="text-red-500 hover:text-red-700 p-2">
+                                <button className="text-red-500 hover:text-red-700 p-2 btn">
                                     <MdDelete onClick={() => handleDeletPlayer(player)} size={22} />
                                 </button>
-
                             </div>
-
-
                         )
-                    }
+                     }
                     )
                 }
             </div>
         </div>
     );
 };
-
 export default Selected;

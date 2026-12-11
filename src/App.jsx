@@ -19,13 +19,15 @@ import { ToastContainer } from "react-toastify";
   return (
     <>
     <div className="w-11/12 mx-auto">
+    
         <Nabvar coin={coin}></Nabvar>
+
         <Banner></Banner>
+
         <Suspense fallback={<p>Lodding...</p>}>
           <AvaliablePlayer coin={coin} setCoin={setCoin} playerData={playerData}></AvaliablePlayer>
         </Suspense>
         
-
         <ToastContainer />
     </div>
     </>
